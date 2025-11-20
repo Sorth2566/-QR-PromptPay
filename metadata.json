@@ -1,0 +1,5 @@
+{
+  "name": "Thai Smart Invoice1",
+  "description": "A professional invoice generator tailored for Thai businesses with PromptPay QR code integration and AI-powered payment messaging.",
+  "requestFramePermissions": []
+}
